@@ -1,13 +1,13 @@
-# EverTrend — Clothing Store (Demo)
+# YsherTrend — Clothing Store 
 
-This is a professional, responsive multi-page clothing store demo built with **HTML5**, **CSS**, and **vanilla JavaScript**.
+This is a professional, responsive multi-page clothing store built with **HTML5**, **CSS**, and **vanilla JavaScript**.
 
 ## Features
 - Multi-page: Home, Products, About, Contact
 - Responsive layout (mobile-first friendly)
-- Simple product listing, search, sort and demo cart logic
+- Simple product listing, search, sort and  cart logic
 - Clean, modular project structure
-- Ready for deployment on GitHub Pages / Netlify / Vercel
+- Ready for deployment on GitHub Pages / Netlify
 
 ## Project structure
 ```
@@ -20,7 +20,6 @@ clothing-store/
 │── /js/script.js
 │── /images (placeholder assets)
 │── README.md
-```
 
 ## How to use
 1. Extract the files and review the code.
